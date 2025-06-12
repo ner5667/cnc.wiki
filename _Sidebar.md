@@ -1,0 +1,3 @@
+Götter
+NPC
+Taroot
