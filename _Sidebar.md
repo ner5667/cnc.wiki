@@ -1,5 +1,5 @@
-Götter
+[[Götter]]
 
-NPC
+[[NPC]]
 
-Taroot
+[[Taroot]]
