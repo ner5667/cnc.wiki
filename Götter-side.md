@@ -1,1 +1,0 @@
-Götter sidebar
